@@ -1,0 +1,6 @@
+module blink_dialog
+typeinfo appblink_dialog.qmltypes
+prefer :/qt/qml/blink_dialog/
+Main 254.0 Main.qml
+depends QtQuick
+

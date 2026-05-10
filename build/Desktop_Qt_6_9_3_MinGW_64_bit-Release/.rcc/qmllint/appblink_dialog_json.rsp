@@ -1,0 +1,12 @@
+--bare
+-I
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Release
+-I
+C:/Users/OALH/MyFiles/IDE/Qt/6.9.3/mingw_64/qml
+--resource
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Release/.qt/rcc/qmake_blink_dialog.qrc
+--resource
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Release/.qt/rcc/appblink_dialog_raw_qml_0.qrc
+C:/Users/OALH/MyFiles/Projects/blink_dialog/Main.qml
+--json
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Release/appblink_dialog_qmllint.json

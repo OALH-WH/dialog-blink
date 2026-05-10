@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-b5a8bef9b7e031ec3048.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "blink_dialog",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-588e6a81cb4377a847d2.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-934a949c8be957c8333d.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-5a564240650dd5766f84.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-96dd53632f5f324c2fc4.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-4c8dda541c5742ddc8e0.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog-Debug-86413250685d2de894d0.json",
+					"name" : "appblink_dialog",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_autogen-Debug-b13d64cc3dd20342dc9c.json",
+					"name" : "appblink_dialog_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_autogen_timestamp_deps-Debug-29db14026a1424b16ce7.json",
+					"name" : "appblink_dialog_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_copy_qml-Debug-9a6e7f778073e1287068.json",
+					"name" : "appblink_dialog_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_copy_res-Debug-b076704fab14de2b58a1.json",
+					"name" : "appblink_dialog_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_qmlimportscan-Debug-93b18db802d2ebac3d66.json",
+					"name" : "appblink_dialog_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_qmllint-Debug-7d78a8136188dc9f8fb9.json",
+					"name" : "appblink_dialog_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_qmllint_json-Debug-bd1be6d2c97933f8f90d.json",
+					"name" : "appblink_dialog_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_qmllint_module-Debug-1dd65f367e6857341339.json",
+					"name" : "appblink_dialog_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appblink_dialog_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appblink_dialog_qmltyperegistration-Debug-9d5dbcd7c925b31d763e.json",
+					"name" : "appblink_dialog_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appblink_dialog_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appblink_dialog_aotstats_target-Debug-1533e119d436fd4f4470.json",
+					"name" : "module_appblink_dialog_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "C:/Users/OALH/MyFiles/Projects/blink_dialog"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

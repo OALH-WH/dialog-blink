@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/blink_dialog/">
+    <file alias="Main.qml">C:/Users/OALH/MyFiles/Projects/blink_dialog/Main.qml</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/OALH/MyFiles/Projects/blink_dialog
+-cmake-output
+-output-file
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/qml_imports/appblink_dialog_conf.cmake
+-importPath
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/blink_dialog
+-importPath
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug
+-importPath
+C:/Users/OALH/MyFiles/IDE/Qt/6.9.3/mingw_64/qml
+-qrcFiles
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/qmake_blink_dialog.qrc
+C:/Users/OALH/MyFiles/Projects/blink_dialog/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/appblink_dialog_raw_qml_0.qrc
